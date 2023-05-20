@@ -23,7 +23,7 @@ Change directory into the clone.
 Install the rmeta script:  
 `sudo mv rmeta.sh /usr/bin/rmeta`  
 Make sure it has execute permissions:  
-sudo chmod +x /usr/bin/rmeta
+`sudo chmod +x /usr/bin/rmeta`  
 
 You now have rmeta installed and ready for use.
 
