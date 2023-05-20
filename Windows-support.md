@@ -39,12 +39,12 @@ To access files outside of WSL you will need to navigate to the correct drive an
 ##### Usage of rmeta:
 Please note this script will modify the metadata for ALL files in the active directory.
 
-[command] [argument]
-For mkv files:
-`rmeta mkv`
+[command] [argument]  
+For mkv files:  
+`rmeta mkv`  
 
-For mp4 files:
-`rmeta mp4`
+For mp4 files:  
+`rmeta mp4`  
 
-For both mkv and mp4 files:
-`rmeta all`
+For both mkv and mp4 files:  
+`rmeta all`  
