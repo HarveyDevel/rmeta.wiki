@@ -1,5 +1,5 @@
 #### Linux:
-WIP
+Installation and usage documentation for [Linux](https://github.com/HarveyDevel/rmeta/wiki/Linux-support)
 
 #### Windows:  
-WIP documentation for [Windows support](https://github.com/HarveyDevel/rmeta/wiki/Windows-support) via WSL
+WIP installation and usage documentation for [Windows via WSL](https://github.com/HarveyDevel/rmeta/wiki/Windows-support)
