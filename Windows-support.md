@@ -4,7 +4,7 @@ rmeta is designed for Linux but can run on windows via WSL. Which makes it more 
 
 First you need to install WSL's default distribution Ubuntu. Open command prompt or powershell and run:  
 `wsl --install`  
-Now reboot your system.
+Accept any prompts and reboot your system when its finished.
 
 After reboot Ubuntu WSL will launch if it does not, launch it from your start menu. You will need to give Ubuntu WSL a new username and password.
 
