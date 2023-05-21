@@ -17,17 +17,13 @@ Update the Ubuntu WSL package index and update packages. Enter the password you 
 
 #### Installing the dependencies:
 Install the required dependencies for downloading and using rmeta.  
-`sudo apt install git kid3-cli mkvtoolnix`
-
-#### Clone rmeta's repository:
-`git clone https://github.com/HarveyDevel/rmeta.git`
+`sudo apt install kid3-cli mkvtoolnix`
 
 #### Installing rmeta:
-Change directory into the clone.  
-`cd rmeta`  
-Install the rmeta script:  
-`sudo mv rmeta.sh /usr/bin/rmeta`  
-Make sure it has execute permissions:  
+
+#### Install rmeta:  
+`sudo wget -P /usr/bin https://raw.githubusercontent.com/HarveyDevel/rmeta/master/rmeta`  
+Make sure the file has execute permissions:  
 `sudo chmod +x /usr/bin/rmeta`  
 
 rmeta is now installed and ready for use.
