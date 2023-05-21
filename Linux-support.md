@@ -1,13 +1,12 @@
 #### Install dependencies for your distribution.  
 [mkvtoolnix](https://mkvtoolnix.download)  
 [kid3](https://kid3.kde.org)  
-\+ git for cloning the repository
 
 Debian/Ubuntu based distribution(s):  
-`sudo apt install kid3-cli mkvtoolnix git`  
+`sudo apt install kid3-cli mkvtoolnix`  
 
 Solus:  
-`sudo eopkg it kid3-cli mkvtoolnix git`  
+`sudo eopkg it kid3-cli mkvtoolnix`  
 
 
 #### Install rmeta:  
