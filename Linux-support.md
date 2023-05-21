@@ -10,12 +10,8 @@ Solus:
 `sudo eopkg it kid3-cli mkvtoolnix git`  
 
 
-#### Clone the rmeta repository:  
-`git clone https://github.com/HarveyDevel/rmeta.git`  
-
 #### Install rmeta:  
-`cd rmeta`  
-`sudo cp rmeta.sh /usr/bin/rmeta`  
+`sudo wget -P /usr/bin https://raw.githubusercontent.com/HarveyDevel/rmeta/master/rmeta`  
 Make sure the file has execute permissions:  
 `sudo chmod +x /usr/bin/rmeta`  
 
