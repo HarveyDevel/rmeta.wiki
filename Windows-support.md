@@ -43,5 +43,5 @@ For mp4 files:
 For both mkv and mp4 files:  
 `rmeta all`  
 
-You can append -r or --recursive to any `rmeta` command to modify files under each directory recursively:  
+You can append -r to any `rmeta` command to modify files under each directory recursively:  
 `rmeta all -r`
