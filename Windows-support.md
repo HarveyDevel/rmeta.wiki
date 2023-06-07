@@ -1,4 +1,4 @@
-#### Bash scripts on Windows?
+#### Windows support.
 This documentation is a work in progress.
 
 `rmeta` is designed for Linux but can run on windows via WSL. Which makes it more complicated but... it is possible.
